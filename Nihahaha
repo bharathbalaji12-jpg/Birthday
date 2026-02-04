@@ -1,0 +1,162 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Happy Birthday, Nihahaha! 🎉</title>
+  <meta name="theme-color" content="#ff2d75">
+
+  <style>
+    *{box-sizing:border-box;margin:0;padding:0;}
+
+    body{
+      height:100%;
+      background:#fff6f8;
+      font-family:system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial;
+      color:#333;
+      -webkit-font-smoothing:antialiased;
+      overflow:hidden;
+    }
+
+    .page{
+      position:relative;
+      min-height:100svh;
+      display:grid;
+      place-items:center;
+      padding:20px;
+    }
+
+    .bg{
+      position:absolute;
+      inset:0;
+      background:
+        radial-gradient(1000px 520px at 50% -10%, #ffe1ec 0%, transparent 60%),
+        radial-gradient(780px 360px at 100% 10%, #ffeef6 0%, transparent 60%),
+        linear-gradient(#fff6f8,#ffeef4 40%,#fff6f8);
+      z-index:0;
+    }
+
+    /* Balloons */
+    .balloons{position:absolute;inset:0;z-index:1;pointer-events:none;}
+
+    .balloon{
+      position:absolute;
+      bottom:-120px;
+      width:var(--size,60px);
+      height:calc(var(--size,60px)*1.25);
+      left:var(--x,50%);
+      transform:translateX(-50%);
+      border-radius:50% 50% 45% 45%;
+      background:var(--color,#ff2d75);
+      animation:floatUp var(--dur,10s) linear infinite;
+      opacity:0.9;
+      box-shadow:inset -8px -12px 0 rgba(0,0,0,0.06);
+    }
+
+    .balloon:after{
+      content:"";
+      position:absolute;
+      bottom:-22px;
+      left:50%;
+      transform:translateX(-50%);
+      width:2px;
+      height:26px;
+      background:#6667;
+    }
+
+    @keyframes floatUp{
+      0%{transform:translate(-50%,0) rotate(0deg);opacity:0;}
+      10%{opacity:1;}
+      60%{transform:translate(-50%,-60svh) rotate(8deg);}
+      100%{transform:translate(-50%,-110svh) rotate(15deg);opacity:0;}
+    }
+
+    .b1{--x:12%; --size:64px; --dur:8s;  --color:#ff2d75;}
+    .b2{--x:28%; --size:70px; --dur:10s; --color:#ff8c00;}
+    .b3{--x:48%; --size:76px; --dur:9s;  --color:#00c3ff;}
+    .b4{--x:68%; --size:72px; --dur:11s; --color:#8e44ad;}
+    .b5{--x:86%; --size:64px; --dur:7.5s;--color:#2ecc71;}
+
+    .hero{
+      position:relative;
+      z-index:3;
+      text-align:center;
+      padding:20px;
+      width:90%;
+      max-width:800px;
+    }
+
+    h1{
+      font-size:clamp(2rem,6vw,4rem);
+      font-weight:800;
+      color:#ff2d75;
+      text-shadow:0 0 12px #ff6da788;
+      animation:glow 2.5s ease-in-out infinite;
+      margin-bottom:10px;
+    }
+
+    @keyframes glow{
+      0%,100%{text-shadow:0 0 8px #ff6da777;}
+      50%{text-shadow:0 0 22px #ff2d75aa;}
+    }
+
+    .subtitle{
+      font-size:clamp(1rem,3.5vw,1.4rem);
+      color:#444;
+      margin-bottom:18px;
+    }
+
+    .emoji{
+      font-size:clamp(2.5rem,10vw,4rem);
+      margin-bottom:12px;
+    }
+
+    .btn{
+      display:inline-flex;
+      padding:14px 20px;
+      background:#ff2d75;
+      color:#fff;
+      font-size:1.1rem;
+      font-weight:700;
+      border-radius:12px;
+      text-decoration:none;
+      box-shadow:0 8px 18px #ff2d7555;
+      transition:0.2s;
+      margin-top:12px;
+    }
+
+    .btn:hover{background:#e6005c;}
+    .btn:active{transform:scale(0.96);}
+  </style>
+</head>
+
+<body>
+  <div class="page">
+
+    <div class="bg"></div>
+
+    <!-- Balloons -->
+    <div class="balloons">
+      <div class="balloon b1"></div>
+      <div class="balloon b2"></div>
+      <div class="balloon b3"></div>
+      <div class="balloon b4"></div>
+      <div class="balloon b5"></div>
+    </div>
+
+    <!-- Main content -->
+    <div class="hero">
+      <div class="emoji">🎂🎈✨</div>
+      <h1>Happy Birthday, Nihahaha!</h1>
+      <p class="subtitle">Wishing you joy, laughter, and lots of cake today! 💖</p>
+
+      <!-- WhatsApp Share -->
+      <a class="btn" href="https://wa.me/?text=🎉%20Happy%20Birthday%2C%20Nihahaha!%20I%20made%20you%20a%20special%20birthday%20page%20🎈%20Check%20it%20out%3A%20https://bharathbalaji12-jpg.github.io/Birthday/" target="_blank">
+        💚 Share on WhatsApp
+      </a>
+    </div>
+
+  </div>
+</body>
+</html>
